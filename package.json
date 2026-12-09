@@ -7,7 +7,8 @@
     "start": "astro dev",
     "build": "NODE_OPTIONS='--max-old-space-size=8192' astro check && NODE_OPTIONS='--max-old-space-size=8192' astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "pdf": "node scripts/generate-pdf.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.3.1",
@@ -19,6 +20,7 @@
     "typescript": "^5.2.2"
   },
   "devDependencies": {
-    "@tailwindcss/typography": "^0.5.10"
+    "@tailwindcss/typography": "^0.5.10",
+    "playwright": "^1.65.2"
   }
 }

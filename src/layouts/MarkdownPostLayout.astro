@@ -42,16 +42,16 @@ const isProject = categories.includes("proyecto");
       )
     }
 
-    <h1 class="text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl break-words">
+    <h1 class="text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl break-words print:text-zinc-900">
       {frontmatter.title}
     </h1>
-    <div class="mt-3 mb-8 text-sm text-amber-400 sm:text-base">
+    <div class="mt-3 mb-8 text-sm text-amber-400 sm:text-base print:text-amber-700">
       {formatDate(frontmatter.pubDate)}
     </div>
 
     {
       frontmatter.image && (
-        <div class="mb-8 overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900">
+        <div class="article-hero mb-8 overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900">
           {isLocalImage ? (
             <img
               src={frontmatter.image}

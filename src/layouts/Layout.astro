@@ -84,6 +84,40 @@ const { title, description, image, narrow = false } = Astro.props;
 					padding: 0 !important;
 				}
 
+				article,
+				article * {
+					color: #18181b !important;
+				}
+
+				article a,
+				.prose a {
+					color: #a16207 !important;
+					text-decoration: underline;
+				}
+
+				.prose strong,
+				.prose h1,
+				.prose h2,
+				.prose h3,
+				.prose h4 {
+					color: #09090b !important;
+				}
+
+				.prose code {
+					color: #854d0e !important;
+					background: #f4f4f5 !important;
+				}
+
+				.prose thead th {
+					color: #09090b !important;
+					border-color: #d4d4d8 !important;
+				}
+
+				.prose td,
+				.prose th {
+					border-color: #d4d4d8 !important;
+				}
+
 				.cv-print,
 				.cv-print * {
 					color: #18181b !important;
@@ -100,6 +134,51 @@ const { title, description, image, narrow = false } = Astro.props;
 				a {
 					color: inherit !important;
 					text-decoration: underline;
+				}
+
+				.prose table,
+				.prose figure,
+				.prose pre,
+				.mermaid,
+				.mermaid svg {
+					break-inside: avoid;
+					page-break-inside: avoid;
+				}
+
+				.prose h2,
+				.prose h3 {
+					break-after: avoid;
+					page-break-after: avoid;
+				}
+
+				.article-hero {
+					max-height: 220px;
+					overflow: hidden;
+				}
+
+				.article-hero img,
+				.prose img {
+					max-height: 220px;
+					width: auto;
+					max-width: 100%;
+					object-fit: cover;
+					object-position: top;
+					break-inside: avoid;
+					page-break-inside: avoid;
+				}
+
+				.mermaid {
+					background: #f4f4f5 !important;
+					padding: 0.75rem;
+					border-radius: 0.5rem;
+				}
+
+				.mermaid text,
+				.mermaid .nodeLabel,
+				.mermaid .edgeLabel,
+				.mermaid span {
+					color: #fafafa !important;
+					fill: #fafafa !important;
 				}
 			}
 		</style>
